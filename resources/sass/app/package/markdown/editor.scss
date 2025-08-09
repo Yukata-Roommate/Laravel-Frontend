@@ -1,0 +1,51 @@
+/*****************************************
+ * Package Markdown
+ *
+ * Editor
+ *****************************************/
+
+/*----------------------------------------*
+ * Imports
+ *----------------------------------------*/
+
+@use "../mixin/button" as *;
+
+/*----------------------------------------*
+ * Styles
+ *----------------------------------------*/
+
+.markdown-editor {
+    &__header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 1rem;
+    }
+
+    &__buttons {
+        display: flex;
+        gap: 0.5rem;
+
+        &--feature {
+            display: none;
+            gap: 0.5rem;
+            border: 1px solid #a2a2a2;
+            border-radius: 0.5rem;
+            padding: 0.5rem;
+            background-color: inherit;
+            margin-bottom: 0.5rem;
+
+            &.active {
+                display: flex;
+            }
+        }
+    }
+
+    & .button {
+        @include button(#198754, #ffffff);
+
+        &--preview {
+            @include button(#0dcaf0, #ffffff);
+        }
+    }
+}
